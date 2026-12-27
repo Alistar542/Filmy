@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" alt="Filmy logo: a cinema ticket next to the word filmy" width="480"></p>
+
 # Filmy for Android (native)
 
 A fully native Android app for Filmy, written in Kotlin with Jetpack Compose. One app, two layouts: **Android TV** (remote control, left
