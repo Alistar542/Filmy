@@ -1,0 +1,34 @@
+{
+  "_help": [
+    "HOW TO USE: change the addresses below to your server's, then build the app: this file is packed into it as the default.",
+    "Without rebuilding, load an edited copy in Settings > Your video sources (File address, or Import file). It replaces the built-in one until you press Remove.",
+    "Lines named _help are notes. The app ignores them, and you can delete them.",
+    "",
+    "name     : shown in the player. Required.",
+    "movie    : address for a film.    {tmdbId} is replaced with the film's TMDB id.",
+    "episode  : address for an episode. {tmdbId} is the series' TMDB id; {season} and {episode} are numbers ({season2} and {episode2} give 01, 02 ...).",
+    "           Give movie, episode, or both. Rename the parameters to whatever your API calls them; only the {words} in braces are replaced.",
+    "",
+    "movieServers / episodeServers : names put into {server}, tried in this order. 'servers' can be used instead to give both the same list.",
+    "NO SERVERS? Delete the lists (or leave them empty as []). The address is then used as it is, and 'something={server}' is removed from it.",
+    "",
+    "stream   : only for APIs that answer with JSON. Says where the video link is. Examples:",
+    "           {\"m3u8\": \"...\"}                        ->  \"stream\": \"m3u8\"",
+    "           {\"data\": {\"files\": [{\"link\": \"...\"}]}}  ->  \"stream\": \"data.files.0.link\"",
+    "           Delete it if the field is called url, or if the address is the video itself (.m3u8, .mp4).",
+    "",
+    "Addresses need https. Plain http works only for a server on your home network.",
+    "A home server's IP address may change: if a JSON API stops answering, the app searches the Wi-Fi for it on the same port.",
+    "Add more blocks to the list for more servers or APIs; they are tried from the top."
+  ],
+  "sources": [
+    {
+      "name": "My server",
+      "movie": "https://your-server.example/api/movie/play?tmdb_id={tmdbId}&audio=original&server={server}",
+      "episode": "https://your-server.example/api/tv/play?tmdb_id={tmdbId}&season={season}&episode={episode}&audio=original&server={server}",
+      "movieServers": ["server-1", "server-2"],
+      "episodeServers": ["server-1", "server-2"],
+      "stream": "m3u8"
+    }
+  ]
+}
