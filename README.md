@@ -11,6 +11,21 @@ to your server's address. It ships as a placeholder, and nothing will play from 
 Web views remain in two places: YouTube's embedded player for trailers and official free copies (**Watch free**),
 which YouTube only allows inside a web view, and the TMDB page under **More** on a film page.
 
+## Screenshots
+
+On Android TV:
+
+| | |
+| :---: | :---: |
+| ![Home](docs/screenshots/home.jpg) | ![Film page](docs/screenshots/details.jpg) |
+| **Home** | **Film page** |
+| ![Browse](docs/screenshots/browse.jpg) | ![Playlists](docs/screenshots/playlists.jpg) |
+| **Browse** | **Playlists** |
+| ![Live TV](docs/screenshots/live.jpg) | ![Search](docs/screenshots/search.jpg) |
+| **Live TV** | **Search** |
+
+Film artwork and details come from [TMDB](https://www.themoviedb.org). This product uses the TMDB API but is not endorsed or certified by TMDB.
+
 ## What's in it
 
 | Screen | Notes |
